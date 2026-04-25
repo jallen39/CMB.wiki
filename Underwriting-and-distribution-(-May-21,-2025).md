@@ -1,5 +1,12 @@
 From: Andreas Uthemann <[AUthemann@bank-banque-canada.ca](mailto:AUthemann@bank-banque-canada.ca)> 
+Agree, I’ll follow up on that with our debt management team to see what I can find out about it. Maybe they can put me in touch with someone on the dealer side.
 
+From: Shaoteng Li <[ShaotengLi@bank-banque-canada.ca](mailto:ShaotengLi@bank-banque-canada.ca)> 
+Thanks Andreas and Mustapha! The role of “stabilising manager” looks rather interesting. It seems that the stabilising manager can decide whether or not to maintain/stabilize the price or yield around the CMB issuance. I guess this could be important for understanding the jumps in CMB-GoC spreads that we discussed earlier. 
+
+SHAOTENG had s snapshot of what this means. 
+
+From: Andreas Uthemann <[AUthemann@bank-banque-canada.ca](mailto:AUthemann@bank-banque-canada.ca)> 
 Ok, I understand. So, “highest bidding underwriter” is based on the “principal amount of bonds” information in the “underwriting and distribution” section then. Thanks for the clarification.
 
 Also good to know that the MTRS prices can be related to the issue price and selling commission information of the circulars.

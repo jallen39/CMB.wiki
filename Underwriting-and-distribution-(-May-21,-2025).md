@@ -2,6 +2,8 @@ Hi Andreas,
 
 That information is located in the CMB circulars, under the “Underwriting and distribution” section. What I call the highest bidding underwriter is essentially the underwriter who agrees to purchase the highest amount of principal, i.e., the one listed first in the area where every underwriter and the specific amount of principal it agreed to purchase are written. I’ve attached CMB series 98a to demonstrate. On page 16 of the circular, we can see that Scotia agrees to purchase 900k worth of CMBs, making it the highest bidder. Then if I look in MTRS for trades by Scotia on the day this CMB series was issued, I see the following:
 
+IMAGE was attached showing an example. 
+
 The amounts allotted to each underwriter (as described in the circular, page 16) are roughly equivalent to the amounts that Scotia sells to each. Column “total_q” is in millions. Thus, RBC Dominion is allotted 450 millions according to the circular, and in MTRS we see Scotia selling 445 millions to them; this same logic applies to the other underwriters.
 
 

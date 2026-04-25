@@ -1,3 +1,13 @@
+From: Andreas Uthemann <[AUthemann@bank-banque-canada.ca](mailto:AUthemann@bank-banque-canada.ca)> 
+
+Ok, I understand. So, “highest bidding underwriter” is based on the “principal amount of bonds” information in the “underwriting and distribution” section then. Thanks for the clarification.
+
+Also good to know that the MTRS prices can be related to the issue price and selling commission information of the circulars.
+
+Btw, if you look at circular 98a, you’ll find Scotia mentioned on page 4 as “stabilising manager”. I’ll check with our DM team to see whether they know what exactly the role of this manager is.
+
+
+
 Hi Andreas,
 
 That information is located in the CMB circulars, under the “Underwriting and distribution” section. What I call the highest bidding underwriter is essentially the underwriter who agrees to purchase the highest amount of principal, i.e., the one listed first in the area where every underwriter and the specific amount of principal it agreed to purchase are written. I’ve attached CMB series 98a to demonstrate. On page 16 of the circular, we can see that Scotia agrees to purchase 900k worth of CMBs, making it the highest bidder. Then if I look in MTRS for trades by Scotia on the day this CMB series was issued, I see the following:
